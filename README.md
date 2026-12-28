@@ -48,6 +48,4 @@ Project focused on workflow tracking.
   💚 Thanks for visiting my profile!
 </h3>
 
-<p align="center">
-  <code>01000011 01101111 01100100 01100101</code>
-</p>
+
