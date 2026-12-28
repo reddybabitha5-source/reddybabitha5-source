@@ -1,28 +1,40 @@
-# Hi 👋, I'm Babitha!
 
-### Aspiring Software Developer | Python | SQL | Web Development
+<h1 align="center">Hi 👋, I'm Babitha</h1>
 
-I'm a passionate learner interested in software development and technology.
+<h3 align="center">💻 Aspiring Software Developer</h3>
 
-### 👩‍💻 About Me
-- 🌱 Currently learning Python, SQL, HTML, CSS and JavaScript.
-- 💻 Practicing programming and problem-solving.
-- 🚀 Interested in building real-world projects.
-- 📚 Always eager to learn new technologies.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00FF00&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Python+Developer+in+Progress;Learning+SQL+%26+Web+Development;Keep+Learning+%26+Keep+Coding!" />
+</p>
 
-### 🛠️ Technical Skills
-- **Programming:** Python
-- **Database:** MySQL, SQL
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, VS Code
+---
 
-### 📂 Projects
-- Login Page using HTML and CSS
-- MovieVault – Movie-related project using LLM
+### 🟢 ABOUT ME
 
-### 🎯 Career Goal
-To become a skilled software developer and build useful applications.
+- 🌱 Learning Python, SQL, HTML, CSS & JavaScript
+- 💻 Practicing coding and problem-solving
+- 🚀 Building beginner-friendly projects
+- 🎯 Aspiring Software Developer
 
-### 📫 Connect With Me
-- GitHub: https://github.com/reddybabitha5-source
+### 🛠️ TECH STACK
 
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode"/>
+</p>
+
+### 📂 MY PROJECTS
+
+- 🔹 Login Page – HTML & CSS
+- 🔹 MovieVault – LLM-based project
+
+### 📊 GITHUB STATS
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=reddybabitha5-source&show_icons=true&theme=chartreuse-dark"/>
+</p>
+
+### 🐍 KEEP CODING!
+
+<p align="center">
+  <b>Code. Learn. Build. Repeat. 💚</b>
+</p>
