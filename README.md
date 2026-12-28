@@ -4,37 +4,56 @@
 <h3 align="center">💻 Aspiring Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00FF00&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Python+Developer+in+Progress;Learning+SQL+%26+Web+Development;Keep+Learning+%26+Keep+Coding!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00FF00&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Passionate+Coder;Learning+New+Technologies;Code.+Learn.+Build.+Repeat." />
 </p>
 
 ---
 
-### 🟢 ABOUT ME
+## 🟢 ABOUT ME
 
-- 🌱 Learning Python, SQL, HTML, CSS & JavaScript
-- 💻 Practicing coding and problem-solving
-- 🚀 Building beginner-friendly projects
-- 🎯 Aspiring Software Developer
+- 👩‍💻 Aspiring Software Developer
+- 🌱 Learning Python, SQL, HTML, CSS and JavaScript
+- 💡 Interested in software development and problem-solving
+- 🚀 Building projects and improving my coding skills
+- 🎯 Focused on continuous learning and growth
 
-### 🛠️ TECH STACK
+---
+
+## 🛠️ TECH STACK
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode"/>
 </p>
 
-### 📂 MY PROJECTS
+---
 
-- 🔹 Login Page – HTML & CSS
-- 🔹 MovieVault – LLM-based project
+## 📂 MY PROJECTS
 
-### 📊 GITHUB STATS
+### 🎬 MovieVault
+Movie-related project using Large Language Models (LLM).
 
-<p>
+### ☕ CafeHub
+Cafe-related project.
+
+### 📊 FlowTrack
+Project focused on workflow tracking.
+
+---
+
+## 📊 GITHUB STATS
+
+<p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=reddybabitha5-source&show_icons=true&theme=chartreuse-dark"/>
 </p>
 
-### 🐍 KEEP CODING!
+---
+
+## 💚 CODING MOTTO
 
 <p align="center">
-  <b>Code. Learn. Build. Repeat. 💚</b>
+<b>Eat. Sleep. Code. Repeat.</b>
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=100&section=footer"/>
 </p>
