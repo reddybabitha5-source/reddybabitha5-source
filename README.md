@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Babitha!
 
-<!--
-**reddybabitha5-source/reddybabitha5-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Python | SQL | Web Development
 
-Here are some ideas to get you started:
+I'm a passionate learner interested in software development and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🌱 Currently learning Python, SQL, HTML, CSS and JavaScript.
+- 💻 Practicing programming and problem-solving.
+- 🚀 Interested in building real-world projects.
+- 📚 Always eager to learn new technologies.
+
+### 🛠️ Technical Skills
+- **Programming:** Python
+- **Database:** MySQL, SQL
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 Projects
+- Login Page using HTML and CSS
+- MovieVault – Movie-related project using LLM
+
+### 🎯 Career Goal
+To become a skilled software developer and build useful applications.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/reddybabitha5-source
+
