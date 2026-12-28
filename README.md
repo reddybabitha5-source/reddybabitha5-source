@@ -30,7 +30,7 @@
 ## 📂 MY PROJECTS
 
 ### 🎬 MovieVault
-Movie-related project using Large Language Models (LLM).
+Movie-related project 
 
 ### ☕ CafeHub
 Cafe-related project.
