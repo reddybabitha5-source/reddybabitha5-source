@@ -40,20 +40,14 @@ Project focused on workflow tracking.
 
 ---
 
-## 📊 GITHUB STATS
-
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=reddybabitha5-source&show_icons=true&theme=chartreuse-dark"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a00,50:00cc44,100:001a00&height=120&section=footer"/>
 </p>
 
----
-
-## 💚 CODING MOTTO
-
-<p align="center">
-<b>Eat. Sleep. Code. Repeat.</b>
-</p>
+<h3 align="center">
+  💚 Thanks for visiting my profile!
+</h3>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=100&section=footer"/>
+  <code>01000011 01101111 01100100 01100101</code>
 </p>
